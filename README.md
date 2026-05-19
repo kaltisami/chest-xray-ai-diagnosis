@@ -96,8 +96,8 @@ The system can detect 18 different chest pathologies:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/kaltisami/cxr-ai-api.git
-   cd cxr-ai-api
+   git clone https://github.com/kaltisami/chest-xray-ai-diagnosis.git
+   cd chest-xray-ai-diagnosis
    ```
 
 2. **Setup Conda environment**
@@ -216,7 +216,7 @@ conda run -n cxr-ai python test_segmentation.py
 ## 📁 Project Structure
 
 ```
-cxr-ai-api/
+chest-xray-ai-diagnosis/
 ├── app.py                 # Streamlit web interface
 ├── main.py               # FastAPI application entry point
 ├── start.sh              # Application startup script
@@ -246,10 +246,10 @@ Build and run with Docker:
 
 ```bash
 # Build image
-docker build -t cxr-ai-api .
+docker build -t chest-xray-ai-diagnosis .
 
 # Run container
-docker run -p 8000:8000 -p 8501:8501 cxr-ai-api
+docker run -p 8000:8000 -p 8501:8501 chest-xray-ai-diagnosis
 ```
 
 ## 📈 Performance Benchmarks
